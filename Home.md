@@ -12,3 +12,6 @@
 ### Current issues in llm for agent field
 * Not many people pay attention to reasoning
 * There are too many ways to make reason
+
+### Papers to be added in the future
+[Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters](https://arxiv.org/abs/2212.10001)
