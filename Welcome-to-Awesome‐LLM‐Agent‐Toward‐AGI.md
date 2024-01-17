@@ -3,6 +3,7 @@
 * contribute researcher of llm for a robotics
 * is beneficial for new people in this field
 * can be a tutorial and a good start for this field
+* to find out relation between LLM for agent and LLM for robotics
 
 ### I believe that
 * CoT plays an important role in agent, robotics
@@ -11,7 +12,7 @@
 * Combination of reinforcement learning and LLM is important
 * 3D/LiDAR LLM is important
 * Reasoning for an agent is an important topic
-* combination of CoT and code as policies is important
+* Combination of CoT and code as policies is important
 
 ### Current issues in llm for agent field
 * Not many people pay attention to reasoning
