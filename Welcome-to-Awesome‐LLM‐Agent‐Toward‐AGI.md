@@ -10,7 +10,8 @@
 * Low-level output of llm for robot action is important
 * Combination of reinforcement learning and LLM is important
 * 3D/LiDAR LLM is important
-* Reasoning for agent is important topic
+* Reasoning for an agent is an important topic
+* combination of CoT and code as policies is important
 
 ### Current issues in llm for agent field
 * Not many people pay attention to reasoning
