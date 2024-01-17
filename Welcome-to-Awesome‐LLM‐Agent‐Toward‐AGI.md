@@ -15,6 +15,3 @@
 * Not many people pay attention to reasoning
 * There are too many ways to make reason, which is good for robot&agent?
 * How to inject all information from the real world into LLM efficiently?
-
-### Papers to be added in the future
-[Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters](https://arxiv.org/abs/2212.10001)
