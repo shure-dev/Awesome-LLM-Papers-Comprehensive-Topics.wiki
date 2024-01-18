@@ -14,7 +14,9 @@
 * Reasoning for an agent is an important topic
 * Combination of CoT and code as policies is important
 
-### Current issues in llm for agent field
-* Not many people pay attention to reasoning
+### Current issues in LLM for the robotics intelligence field
+* Not many people pay attention to the reasoning process
+* There are many ways to use LLM to make thinking processes like humans, which one is the best solution?
+* How we can recreate the human brain with LLM?
 * There are too many ways to make reason, which is good for robot&agent?
 * How to inject all information from the real world into LLM efficiently?
