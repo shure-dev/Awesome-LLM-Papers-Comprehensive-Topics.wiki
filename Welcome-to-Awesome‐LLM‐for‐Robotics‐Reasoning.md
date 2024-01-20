@@ -20,3 +20,25 @@
 * How we can recreate the human brain with LLM?
 * There are too many ways to make reason, which is good for robot&agent?
 * How to inject all information from the real world into LLM efficiently?
+
+## Important topics
+
+LLM for
+* Robotics
+* Reasoning
+* Agent
+* Reinforcement learning
+* Prompt engineering
+* Chain of Thought
+* In-Context Learning (ICL)
+* Agent for Minecraft
+* Multimodal LLM for robotics (LiDAR, 3D, PointCloud)
+* Instruction turning
+* VQA
+* Robotics data generation
+* Autonomous Driving
+* Navigation
+* Feedback
+* VLM
+* How to automate experiments with LLM for robotics
+* PEFT(Parameter-Efficient Fine Tuning)
